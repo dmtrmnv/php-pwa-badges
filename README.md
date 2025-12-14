@@ -47,7 +47,8 @@ https://ваш-сайт.ру/generate.php?label=Статус&message=Онлай�
 <img src="https://pwastat.ru/badgen/generate.php?label=Версия&message=2.1.0&color=brightgreen">
 
 <!-- Без иконки -->
-<img src="https://pwastat.ru/badgen/generate.php?label=Лицензия&message=MIT&color=blue&scale=2&icon=0"> ```
+<img src="https://pwastat.ru/badgen/generate.php?label=Лицензия&message=MIT&color=blue&scale=2&icon=0">
+```
 
 ## 📦 Файлы
 1. generate.php — ядро генератора
